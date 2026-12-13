@@ -34,38 +34,38 @@ Homepage: [www.murchinroom.fun](https://www.murchinroom.fun) << 僕が作るも�
 <summary>My Wakatime Data</summary>
 
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-13.93%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-13.97%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.0 MB Used in GitHub's Storage 
  > 
-> 🏆 1,048 Contributions in the Year 2026
+> 🏆 1,070 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 108 Public Repositories 
  > 
-> 🔑 45 Private Repositories 
+> 🔑 46 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                4166 commits        ██████░░░░░░░░░░░░░░░░░░░   24.92 % 
-🌆 Daytime                7701 commits        ████████████░░░░░░░░░░░░░   46.07 % 
-🌃 Evening                4753 commits        ███████░░░░░░░░░░░░░░░░░░   28.44 % 
+🌞 Morning                4166 commits        ██████░░░░░░░░░░░░░░░░░░░   24.89 % 
+🌆 Daytime                7714 commits        ████████████░░░░░░░░░░░░░   46.09 % 
+🌃 Evening                4761 commits        ███████░░░░░░░░░░░░░░░░░░   28.45 % 
 🌙 Night                  95 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   2338 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
-Tuesday                  2883 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
-Wednesday                2814 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.84 % 
-Thursday                 2558 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
-Friday                   2609 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
-Saturday                 1936 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
-Sunday                   1577 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
+Monday                   2338 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
+Tuesday                  2883 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.23 % 
+Wednesday                2814 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.81 % 
+Thursday                 2558 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
+Friday                   2609 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.59 % 
+Saturday                 1945 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
+Sunday                   1589 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.49 % 
 ```
 
 
@@ -85,17 +85,17 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Go** 
 
 ```text
-Go                       42 repos            ████████░░░░░░░░░░░░░░░░░   32.81 % 
-Python                   23 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.97 % 
-Shell                    5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
-TypeScript               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
-CSS                      2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
+Go                       42 repos            ████████░░░░░░░░░░░░░░░░░   32.56 % 
+Python                   23 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
+Swift                    6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
+Shell                    5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
+TypeScript               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
 ```
 
 
 
 
- Last Updated on 12/12/2026 14:21:12 UTC
+ Last Updated on 13/12/2026 12:44:27 UTC
 <!--END_SECTION:waka-->
 
 </details>
